@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "itachi-eye",
+  "version": "${version}",
+  "name": "Itachi Eye Mod",
+  "description": "Visual effects of Sharingan",
+  "authors": [
+    "Imtheshrimp"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/itachi-eye/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "com.itachi.eye.ItachiEyeClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
